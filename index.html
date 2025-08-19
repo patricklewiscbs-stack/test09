@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Auto Detailing - Professional Car Care Services</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#007AFF',
+                        secondary: '#1C1C1E'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            },
+            darkMode: 'class'
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+        body {
+            background-color: #121212;
+            color: #ffffff;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #121212 0%, #1C1C1E 100%);
+        }
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=luxury%20car%20detailing%20service%20professional%20garage%20with%20sleek%20modern%20interior%20dark%20lighting%20premium%20automotive%20care%20workspace%20with%20polished%20concrete%20floors%20and%20sophisticated%20equipment%20setup&width=1920&height=1080&seq=hero001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .overlay {
+            background: rgba(18, 18, 18, 0.7);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 122, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="dark">
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-sm border-b border-gray-800">
+        <div class="w-full px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="font-['Pacifico'] text-2xl text-white">
+                    logo
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-white transition-colors duration-300">Home</a>
+                    <a href="#services" class="text-gray-300 hover:text-white transition-colors duration-300">Services</a>
+                    <a href="#portfolio" class="text-gray-300 hover:text-white transition-colors duration-300">Portfolio</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white transition-colors duration-300">Contact</a>
+                </div>
+                
+                <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-600 transition-colors duration-300 whitespace-nowrap">
+                    Book Now
+                </button>
+                
+                <button class="md:hidden w-8 h-8 flex items-center justify-center text-white" id="mobile-menu-btn">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+            
+            <div class="md:hidden mt-4 hidden" id="mobile-menu">
+                <div class="flex flex-col space-y-4 pb-4">
+                    <a href="#home" class="text-gray-300 hover:text-white transition-colors duration-300">Home</a>
+                    <a href="#services" class="text-gray-300 hover:text-white transition-colors duration-300">Services</a>
+                    <a href="#portfolio" class="text-gray-300 hover:text-white transition-colors duration-300">Portfolio</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white transition-colors duration-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-bg min-h-screen flex items-center">
+        <div class="overlay w-full min-h-screen flex items-center">
+            <div class="w-full px-6 py-20">
+                <div class="max-w-6xl mx-auto">
+                    <div class="max-w-2xl">
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                            Professional Car Detailing
+                        </h1>
+                        <p class="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+                            Transform your vehicle with our premium detailing services. We deliver exceptional results that exceed expectations.
+                        </p>
+                        <button class="bg-primary text-white px-8 py-4 text-lg !rounded-button hover:bg-blue-600 transition-all duration-300 transform hover:scale-105 whitespace-nowrap">
+                            View Our Work
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Portfolio</h2>
+                <p class="text-xl text-gray-400">Witness the transformation of vehicles through our expert detailing</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-secondary !rounded-lg overflow-hidden card-hover">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20sports%20car%20before%20and%20after%20detailing%20comparison%20showing%20dramatic%20improvement%20in%20paint%20shine%20and%20cleanliness%20professional%20automotive%20photography%20with%20dark%20background&width=400&height=300&seq=port001&orientation=landscape" 
+                             alt="Luxury Sports Car Detailing" 
+                             class="w-full h-64 object-cover object-top">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center">
+                                <h3 class="text-xl font-semibold mb-2">Paint Correction</h3>
+                                <p class="text-gray-300">Complete paint restoration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-secondary !rounded-lg overflow-hidden card-hover">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=premium%20sedan%20interior%20detailing%20showcase%20with%20leather%20seats%20dashboard%20and%20steering%20wheel%20perfectly%20cleaned%20and%20conditioned%20professional%20automotive%20interior%20photography&width=400&height=300&seq=port002&orientation=landscape" 
+                             alt="Interior Detailing" 
+                             class="w-full h-64 object-cover object-top">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center">
+                                <h3 class="text-xl font-semibold mb-2">Interior Detailing</h3>
+                                <p class="text-gray-300">Deep cleaning & protection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-secondary !rounded-lg overflow-hidden card-hover">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=ceramic%20coating%20application%20on%20luxury%20vehicle%20showing%20glossy%20protective%20finish%20being%20applied%20by%20professional%20detailer%20with%20specialized%20tools%20and%20equipment&width=400&height=300&seq=port003&orientation=landscape" 
+                             alt="Ceramic Coating" 
+                             class="w-full h-64 object-cover object-top">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center">
+                                <h3 class="text-xl font-semibold mb-2">Ceramic Coating</h3>
+                                <p class="text-gray-300">Long-lasting protection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-secondary !rounded-lg overflow-hidden card-hover">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20SUV%20exterior%20wash%20and%20wax%20service%20showing%20pristine%20clean%20vehicle%20with%20water%20beading%20effect%20professional%20automotive%20detailing%20photography&width=400&height=300&seq=port004&orientation=landscape" 
+                             alt="Full Service Wash" 
+                             class="w-full h-64 object-cover object-top">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center">
+                                <h3 class="text-xl font-semibold mb-2">Full Service Wash</h3>
+                                <p class="text-gray-300">Complete exterior care</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-secondary !rounded-lg overflow-hidden card-hover">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=premium%20wheel%20and%20tire%20detailing%20service%20showing%20perfectly%20cleaned%20alloy%20wheels%20with%20tire%20shine%20application%20professional%20automotive%20photography%20with%20dark%20background&width=400&height=300&seq=port005&orientation=landscape" 
+                             alt="Wheel & Tire Care" 
+                             class="w-full h-64 object-cover object-top">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center">
+                                <h3 class="text-xl font-semibold mb-2">Wheel & Tire Care</h3>
+                                <p class="text-gray-300">Detailed wheel cleaning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-secondary !rounded-lg overflow-hidden card-hover">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=engine%20bay%20detailing%20service%20showing%20clean%20organized%20engine%20compartment%20with%20professional%20cleaning%20and%20dressing%20application%20automotive%20detailing%20photography&width=400&height=300&seq=port006&orientation=landscape" 
+                             alt="Engine Bay Detailing" 
+                             class="w-full h-64 object-cover object-top">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center">
+                                <h3 class="text-xl font-semibold mb-2">Engine Bay Detailing</h3>
+                                <p class="text-gray-300">Complete engine cleaning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 px-6 bg-secondary">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-400">Ready to transform your vehicle? Contact us today</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <form class="space-y-6">
+                        <div>
+                            <input type="text" 
+                                   placeholder="Your Name" 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 !rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300">
+                        </div>
+                        <div>
+                            <input type="email" 
+                                   placeholder="Email Address" 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 !rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300">
+                        </div>
+                        <div>
+                            <input type="tel" 
+                                   placeholder="Phone Number" 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 !rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300">
+                        </div>
+                        <div>
+                            <textarea placeholder="Message" 
+                                      rows="4" 
+                                      class="w-full px-4 py-3 bg-gray-800 border border-gray-700 !rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300 resize-none"></textarea>
+                        </div>
+                        <button type="submit" 
+                                class="w-full bg-primary text-white py-3 !rounded-button hover:bg-blue-600 transition-colors duration-300 font-semibold whitespace-nowrap">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary !rounded-lg">
+                            <i class="ri-phone-line text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Phone</h3>
+                            <p class="text-gray-400">(555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary !rounded-lg">
+                            <i class="ri-mail-line text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Email</h3>
+                            <p class="text-gray-400">info@eliteautodetailing.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary !rounded-lg">
+                            <i class="ri-map-pin-line text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Location</h3>
+                            <p class="text-gray-400">123 Auto Care Drive<br>Professional District, CA 90210</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary !rounded-lg">
+                            <i class="ri-time-line text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Business Hours</h3>
+                            <p class="text-gray-400">Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4 pt-4">
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-gray-800 hover:bg-primary !rounded-lg transition-colors duration-300">
+                            <i class="ri-facebook-fill text-xl text-white"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-gray-800 hover:bg-primary !rounded-lg transition-colors duration-300">
+                            <i class="ri-instagram-line text-xl text-white"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-gray-800 hover:bg-primary !rounded-lg transition-colors duration-300">
+                            <i class="ri-twitter-line text-xl text-white"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-gray-800 py-8 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="font-['Pacifico'] text-2xl text-white mb-4 md:mb-0">
+                    logo
+                </div>
+                
+                <div class="flex space-x-6 mb-4 md:mb-0">
+                    <a href="#" class="w-10 h-10 flex items-center justify-center text-gray-400 hover:text-white transition-colors duration-300">
+                        <i class="ri-facebook-fill text-lg"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center text-gray-400 hover:text-white transition-colors duration-300">
+                        <i class="ri-instagram-line text-lg"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center text-gray-400 hover:text-white transition-colors duration-300">
+                        <i class="ri-twitter-line text-lg"></i>
+                    </a>
+                </div>
+                
+                <p class="text-gray-400 text-sm">
+                    © 2025 Elite Auto Detailing. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu-toggle">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
